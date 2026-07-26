@@ -1,0 +1,15 @@
+# Секреты и личная сессия — НИКОГДА не коммитить
+config.json
+*.session
+*.session-journal
+
+# Импортированные данные
+docs/
+*.tg-import.db
+*.db
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/

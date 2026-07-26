@@ -1,0 +1,8 @@
+{
+  "api_id": 0,
+  "api_hash": "YOUR_TELEGRAM_API_HASH",
+  "gemini_api_key": "YOUR_GEMINI_API_KEY_OR_EMPTY",
+  "session_path": "~/.claude/skills/tg-import/tg.session",
+  "default_tz_offset_hours": 3,
+  "transcribe_model": "gemini-2.0-flash"
+}
